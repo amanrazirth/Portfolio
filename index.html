@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aman Razi | Portfolio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="index.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+</script>
+<script src="index.js"></script>
+<script type="text/javascript">
+   (function(){
+      emailjs.init({
+        publicKey: "2yxpsXhfz2BA1lQfM",
+      });
+   })();
+</script>
+
+</head>
+<body>  
+
+  <div class="hero-section">
+    <video autoplay muted loop id="bg-video">
+      <source src="BOTTLE.mp4" type="video/mp4">
+    </video>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">Aman Razi</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#c2">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#content3">Skills</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <div class="hero-content text-center text-white">
+      <img class="profile img-fluid mb-3" src="newpro.jpg" alt="profile">
+      <h1 class="display-3 fw-bold">Hi! I'm Aman Razi</h1>
+      <h2 class="lead">Full Stack Developer <i class="fa-solid fa-code"></i></h2>
+      <a href="#c2" class="btn btn-primary btn-lg mt-3">Explore More</a>
+    </div>
+  </div>
+
+  <section class="about-section" id="c2">
+          <img src="profile.jpg" alt="">
+    <div class="container text-center text-white">
+      <h1 class="section-title">About Me</h1>
+      <p class="about-text">Hi, I’m Aman Razi, an aspiring Full-Stack Developer passionate about building scalable, efficient, and user-friendly applications using Golang on the backend and React on the frontend. With a strong foundation in HTML, CSS, JavaScript, and React, I am sharpening my backend skills in Golang to become a versatile developer who can handle end-to-end product development. I value problem-solving, critical thinking, and teamwork, and I enjoy collaborating with diverse teams to bring impactful ideas to life.</p>
+      <a href="#content3" class="btn btn-outline-light btn-lg mt-3">My Skills</a>
+    </div>
+  </section>
+
+  <section class="skills-section" id="content3">
+    <div class="container text-center">
+      <h1 class="section-title">Skills</h1>
+      <div class="row justify-content-center mt-5">
+        <div class="col-md-3">
+          <div class="skill-card">
+            <i class="fa-brands fa-html5 fa-5x" style="color:#E44D26;"></i>
+            <h3>HTML</h3>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="skill-card">
+            <i class="fa-brands fa-css3-alt fa-5x" style="color:#1572B6;"></i>
+            <h3>CSS</h3>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="skill-card">
+            <i class="fa-brands fa-js fa-5x" style="color:#F7DF1E;"></i>
+            <h3>JavaScript</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" 
+  class="contact-section">
+  
+    <div class="container py-5">
+          <video autoplay muted loop class="bgvideo" src="COLA.mp4"></video>
+      <h1 class="section-title text-white">Get In Touch</h1>
+      <form action="https://formspree.io/f/xblanzlw" method="POST" enctype="text/plain" class="contact-form mt-4">
+        <input type="text" id="name" name="name" class="form-control mb-3" placeholder="Your Name" required >
+        <input type="email" id="email" name="email" class="form-control mb-3" placeholder="Your Email" required>
+        <textarea name="message" id="message" class="form-control mb-3" rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn btn-primary w-100" onclick="sendMail()">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer text-white text-center py-4">
+    <div class="container">
+      <p class="mb-2">Connect with me</p>
+      <div class="social-icons mb-2">
+        <a href="https://www.linkedin.com" target="_blank"><i class="fab fa-linkedin fa-2x"></i></a>
+        <a href="https://www.instagram.com/raziforreal/" target="_blank"><i class="fab fa-instagram fa-2x"></i></a>
+        <a href="https://github.com" target="_blank"><i class="fab fa-github fa-2x"></i></a>
+        <a href="amarazirth@gmail.com"><i class="fas fa-envelope fa-2x"></i></a>
+      </div>
+      <p class="mb-0">&copy; 2025 Aman Razi | All Rights Reserved</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
